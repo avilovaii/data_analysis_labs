@@ -27,25 +27,11 @@
 
 ```
 lab05_hypothesis/
-├── lab05_hypothesis.ipynb   # ноутбук с решением
-├── AmesHousing.txt          # данные (табуляция как разделитель)
-├── requirements.txt         # зависимости
+├── lab05_hypothesis.ipynb
+├── AmesHousing.txt
+├── requirements.txt
 └── README.md
 ```
-
-## Запуск
-
-1. Установить зависимости (нужен Python 3.9 или новее):
-   ```
-   pip install -r requirements.txt
-   ```
-2. Положить файл `AmesHousing.txt` в эту же папку (путь в ноутбуке указан относительно папки работы).
-3. Открыть ноутбук:
-   ```
-   jupyter notebook lab05_hypothesis.ipynb
-   ```
-   или загрузить его вместе с `AmesHousing.txt` в Google Colab.
-4. Выполнить `Kernel → Restart & Run All` (в Colab `Runtime → Run all`). Весь ноутбук считается около 10 секунд.
 
 ## Воспроизводимость
 
